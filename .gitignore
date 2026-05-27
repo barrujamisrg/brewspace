@@ -1,0 +1,37 @@
+# OS & IDE
+.DS_Store
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.env.local
+
+# Database & Credentials
+koneksi.php
+*.sql
+.env
+
+# PHP & Web Server
+*.log
+error_log
+access_log
+session/
+
+# Node (jika ada)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Composer (dependency manager)
+vendor/
+composer.lock
+
+# Build & Temp files
+*.tmp
+*.cache
+dist/
+build/
+
+# OS temp files
+Thumbs.db

@@ -1,0 +1,17 @@
+<?php
+session_start();
+
+// Rename this file to koneksi.php and update with your database credentials
+$host = "localhost";
+$db = "brewspace";
+$user = "root";
+$pass = ""; // Change this to your database password
+
+// Koneksi
+$conn = new mysqli($host, $user, $pass, $db);
+
+// Cek Koneksi
+if ($conn->connect_error) {
+  die("Koneksi gagal: " . $conn->connect_error);
+}
+?>

@@ -1,0 +1,229 @@
+* {
+  --primary: #b6895b;
+  --bg: #010101;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+}
+
+/* Body Styling */
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("../css/hero.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  padding-top: 80px;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.4rem 7%;
+  background-color: rgba(1, 1, 1, 0.85);
+  border-bottom: 1px solid #513c28;
+  z-index: 9999;
+}
+
+.navbar .navbar-logo {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  font-style: italic;
+}
+
+.navbar .navbar-logo span {
+  color: var(--primary);
+}
+
+/* Container */
+.form-container {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--primary);
+  border: none;
+  color: #ffffff;
+  font-size: 16px;
+  border-radius: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-container {
+  background-color: #ffffff;
+  padding: 35px 30px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .registration-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .login-container {
+    width: 100%;
+  }
+}
+
+/* Heading */
+.login-container h2 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+/* Input Fields */
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border 0.3s ease;
+}
+
+.login-container input:focus {
+  border-color: var(--primary);
+  outline: none;
+}
+
+/* Button */
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--primary);
+  border: none;
+  color: #ffffff;
+  font-size: 16px;
+  border-radius: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-container button:hover {
+  background-color: var(--primary);
+}
+
+/* Error Message */
+.error-message {
+  color: #ff4d4d;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* registrasion wrapper */
+.registration-wrapper {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+  max-width: 800px;
+  padding: 20px;
+}
+
+/* Link Back To Login */
+.login-container p {
+  margin-top: 15px;
+  font-size: 15px;
+}
+
+.login-container a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-container a:hover {
+  text-decoration: underline;
+}
+
+.radio-label {
+  display: flex;
+  align-items: left;
+  margin-top: 15px;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Grup Radio */
+.radio-group {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-start;
+  margin-bottom: 10px;
+}
+
+/* Styling untuk setiap radio + teksnya */
+.radio-group label {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+}
+
+/* Radio Button Default */
+.radio-group input[type="radio"] {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #0077cc;
+  border-radius: 50%;
+  margin-right: 8px;
+  position: relative;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+/* Checked State */
+.radio-group input[type="radio"]:checked::before {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 8px;
+  height: 8px;
+  background-color: #0077cc;
+  border-radius: 50%;
+}
+
+/* Hover Effect */
+.radio-group input[type="radio"]:hover {
+  border-color: #005fa3;
+}
+
+.space {
+  width: 60px;
+  text-align: center;
+}
+
+/* Responsive design */
+@media (max-width: 420px) {
+  .login-container {
+    width: 90%;
+    padding: 25px 20px;
+  }
+}
